@@ -39,12 +39,12 @@ defineProps({
 
 const skills = computed(() => [
   { field: t('ProgrammingLanguages'), value: 'JavaScript, TypeScript, Python, C#, Go, Rust' },
-  { field: t('Frontend'), value: 'Vue, Nuxt, React, Angular, HTML, CSS, Bootstrap/Material/Tailwind' },
+  { field: t('Frontend'), value: 'Vue, Nuxt, React, Nextjs, Angular, Svelte, HTML, CSS, Bootstrap, Material, Tailwind, Sass, Less' },
   { field: t('Backend'), value: 'NodeJS, Express, Nestjs, ElysiaJS, FastApi, Django/DRF, Flask' },
-  { field: t('Cloud'), value: 'AWS (Amplify, Lambda, S3, Cognito),  Google Cloud, Azure' },
-  { field: t('DBMSMQTTORM'), value: 'PostgreSQL, MongoDB, MySQL, Redis, RabbitMQ, Kafka, DynamoDB, Prisma, Drizzle, TypeORM, Sequalize, SqlAlchemy' },
+  { field: t('Cloud'), value: 'AWS (Amplify, IAM, Cognito, VPC, Route 53, CloudFront, Lambda, S3, CloudWatch, EC2, EKS, ECR, KMS, ALB, SQS, SNS),  GCP, Azure' },
+  { field: t('DBMSMQTTORM'), value: 'PostgreSQL, MongoDB, MySQL, Redis, RabbitMQ, Kafka, BullMQ, DynamoDB, Prisma, Drizzle, TypeORM, Sequalize, SqlAlchemy' },
   { field: t('OperatingSystems'), value: 'Linux, Windows' },
-  { field: t('OtherTechnologies'), value: 'Docker, Kubernetes, Nginx, Git, WebRTC, SocketIO' },
+  { field: t('OtherTechnologies'), value: 'Docker, Kubernetes, Helm, Nginx, Git, WebRTC, SocketIO, gRPC, Anthropic, ChatGPT, Gemini, phi3, Llama, LlamaIndex, LangChain, ChromaDb, Langflow, Airflow, RAGAS, Optuna, Cohere, Ansible, OpenTelemetry, Grafana, Prometheus, Terraform' },
   { field: t('Languages'), value: 'Russian (Native), English (B2)' }
 ] as unknown as TableRow<{ field: string, value: string }>[])
 </script>
